@@ -71,13 +71,17 @@ def mock_style_check() -> dict:
     return {f"email_{n}": {"passes": True, "violations": []} for n in range(1, 7)}
 
 
-def run(companies_csv: Path, mock: bool):
+def generate_for_rows(rows: list[dict], mock: bool, client=None) -> tuple[list[dict], dict]:
+    """Core pipeline: rows in, (results, repetition_warnings) out. No file I/O.
+
+    Shared by the CLI (run(), below) and the web app (web/app.py), so both
+    surfaces exercise the exact same generation, style-check, and
+    repetition-check logic.
+    """
     niche_mapping = load_niche_mapping()
     work_links = load_work_links()
-    client = None if mock else get_client()
-
-    with companies_csv.open() as f:
-        rows = list(csv.DictReader(f))
+    if not mock and client is None:
+        client = get_client()
 
     results = []
     for row in rows:
@@ -118,6 +122,14 @@ def run(companies_csv: Path, mock: bool):
         })
 
     repetition_warnings = check_batch(results)
+    return results, repetition_warnings
+
+
+def run(companies_csv: Path, mock: bool):
+    with companies_csv.open() as f:
+        rows = list(csv.DictReader(f))
+
+    results, repetition_warnings = generate_for_rows(rows, mock=mock)
 
     OUTPUT_DIR.mkdir(exist_ok=True)
     out_path = OUTPUT_DIR / "generated_sequences.json"

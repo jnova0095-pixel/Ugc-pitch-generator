@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Supernova Outreach Tool</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Supernova Outreach Tool</h1>
+    <p>Generate personalized 6-email cold outreach sequences, in Julia's voice, from a list of companies.</p>
+  </header>
+
+  <div id="statusBanner" class="banner mock" style="display:none;"></div>
+
+  <div class="panel">
+    <div class="tabs">
+      <button class="tab active" data-tab="manual">Add companies manually</button>
+      <button class="tab" data-tab="csv">Upload CSV</button>
+    </div>
+
+    <div class="tab-content active" id="tab-manual">
+      <div class="grid-2">
+        <div class="field">
+          <label>Company name</label>
+          <input type="text" id="f_company_name" placeholder="Lovable">
+        </div>
+        <div class="field">
+          <label>Contact first name</label>
+          <input type="text" id="f_first_name" placeholder="Anton">
+        </div>
+        <div class="field">
+          <label>Contact email</label>
+          <input type="email" id="f_email" placeholder="anton@example.com">
+        </div>
+        <div class="field">
+          <label>Niche category</label>
+          <select id="f_niche"></select>
+        </div>
+      </div>
+      <div class="field">
+        <label>Brand-specific observation (one real, checkable detail)</label>
+        <textarea id="f_observation" placeholder="Their recent reels have shifted from feature walkthroughs toward founders talking directly to camera..."></textarea>
+      </div>
+      <button class="secondary" id="addCompanyBtn">+ Add company</button>
+
+      <div id="companyList" style="margin-top:16px;"></div>
+    </div>
+
+    <div class="tab-content" id="tab-csv">
+      <label>CSV file (columns: company_name, contact_first_name, contact_email, niche_category, brand_specific_observation)</label>
+      <input type="file" id="csvFile" accept=".csv">
+    </div>
+
+    <div class="actions-row">
+      <label style="display:flex;align-items:center;gap:6px;margin:0;">
+        <input type="checkbox" id="mockToggle" style="width:auto;"> Force mock mode (no API call)
+      </label>
+      <button class="primary" id="generateBtn">Generate sequences</button>
+    </div>
+  </div>
+
+  <div id="errorBox" class="error-box" style="display:none;"></div>
+
+  <div id="resultsPanel" class="panel" style="display:none;">
+    <div class="results-header">
+      <h2 style="margin:0;">Results</h2>
+      <div class="results-actions">
+        <button class="secondary" id="downloadJsonBtn">Download JSON</button>
+        <button class="secondary" id="downloadCsvBtn">Download review CSV</button>
+      </div>
+    </div>
+    <div id="repetitionWarnings"></div>
+    <div id="resultsList"></div>
+  </div>
+</div>
+
+<script src="/static/app.js"></script>
+</body>
+</html>
