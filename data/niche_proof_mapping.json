@@ -1,0 +1,38 @@
+{
+  "saas_tech": {
+    "label": "SaaS / tech",
+    "proof_client": "Durable",
+    "proof_metric": "A recent SaaS client saw 4.51% CTR and 7 signups at $39 CPA from two videos, client-reported",
+    "cleared_for_public_use": false,
+    "anonymised_metric": "A recent SaaS client saw 4.51% CTR and 7 signups at $39 CPA from two videos, client-reported"
+  },
+  "consumer_brand": {
+    "label": "Consumer brand (via agency)",
+    "proof_client": "Coca-Cola / Maggi (via agency partners)",
+    "proof_metric": "Worked with Coca-Cola and Maggi through agency partners on campaign video",
+    "cleared_for_public_use": true,
+    "anonymised_metric": "Worked with global consumer brands through agency partners on campaign video",
+    "notes": "Creditable as worked-with, but footage has usage/timing restrictions. Do not imply footage is shareable."
+  },
+  "health_wellness": {
+    "label": "Health / wellness / lifestyle app",
+    "proof_client": "Headway",
+    "proof_metric": "Repeat UGC work for wellness apps like Headway, including follow-on orders",
+    "cleared_for_public_use": true,
+    "anonymised_metric": "Repeat UGC work for wellness apps, including follow-on orders"
+  },
+  "creative_tools": {
+    "label": "Creative / consumer tech tools",
+    "proof_client": "Bazaart / Airbrush",
+    "proof_metric": "Repeat clients like Bazaart and Airbrush, plus a Canva Creator Program collaboration",
+    "cleared_for_public_use": true,
+    "anonymised_metric": "Repeat creative-app clients, plus a Canva Creator Program collaboration"
+  },
+  "freelance_editing": {
+    "label": "Freelance-platform / editing-heavy",
+    "proof_client": "Fiverr",
+    "proof_metric": "Ongoing UGC and long-form editing work, including custom motion graphics for an AI-tools YouTube series",
+    "cleared_for_public_use": true,
+    "anonymised_metric": "Ongoing UGC and long-form editing work, including custom motion graphics"
+  }
+}

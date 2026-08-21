@@ -1,0 +1,23 @@
+{
+  "_comment": "Fill these in with real, specific links. Never a homepage link. One per niche is a minimum viable start; add more (e.g. per concept type) as you build up a library.",
+  "saas_tech": {
+    "concept_link": "https://REPLACE-ME.com/saas-example-reel",
+    "proof_link": "https://REPLACE-ME.com/durable-case-study-or-anonymised-reel"
+  },
+  "consumer_brand": {
+    "concept_link": "https://REPLACE-ME.com/consumer-brand-example-reel",
+    "proof_link": "https://REPLACE-ME.com/coca-cola-or-maggi-creditable-example"
+  },
+  "health_wellness": {
+    "concept_link": "https://REPLACE-ME.com/wellness-example-reel",
+    "proof_link": "https://REPLACE-ME.com/headway-case-study"
+  },
+  "creative_tools": {
+    "concept_link": "https://REPLACE-ME.com/creative-tools-example-reel",
+    "proof_link": "https://REPLACE-ME.com/bazaart-airbrush-case-study"
+  },
+  "freelance_editing": {
+    "concept_link": "https://REPLACE-ME.com/editing-example-reel",
+    "proof_link": "https://REPLACE-ME.com/fiverr-case-study"
+  }
+}
